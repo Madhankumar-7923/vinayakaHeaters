@@ -7,7 +7,6 @@ function formatNumber(value) {
 
 // Function to animate the number change
 function animateValue(id, start, end, duration) {
-
     const element = document.getElementById(id);
     if (!element) return;
 
@@ -15,7 +14,6 @@ function animateValue(id, start, end, duration) {
     let startTime = null;
 
     function step(timestamp) {
-
         if (!startTime) startTime = timestamp;
         const progress = Math.min((timestamp - startTime) / duration, 1);
         const currentValue = Math.floor(progress * range + start);
@@ -24,7 +22,6 @@ function animateValue(id, start, end, duration) {
         if (progress < 1) {
             requestAnimationFrame(step);
         }
-
     }
 
     requestAnimationFrame(step);
@@ -32,7 +29,6 @@ function animateValue(id, start, end, duration) {
 
 // Callback function for Intersection Observer
 function handleIntersection(entries, observer) {
-
     entries.forEach(entry => {
         if (entry.isIntersecting) {
             animateValue("year", 0, 25, 2000);
@@ -40,7 +36,6 @@ function handleIntersection(entries, observer) {
             animateValue("clients", 0, 45, 2000);
             observer.unobserve(entry.target);
         }
-
     });
 }
 
@@ -49,10 +44,10 @@ const observer = new IntersectionObserver(handleIntersection, {
     threshold: 0.3
 });
 
-// Start observing the container
+// Start observing the trigger element (first counter box)
 document.addEventListener("DOMContentLoaded", () => {
-    const container = document.getElementById('count_Box');
-    if (container) {
-        observer.observe(container);
+    const trigger = document.querySelector('.count_box_trigger');
+    if (trigger) {
+        observer.observe(trigger);
     }
 });

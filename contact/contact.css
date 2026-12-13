@@ -18,28 +18,6 @@ body {
     color: black;
 }
 
-/*Navbar*/
-
-.container-fluid {
-    padding: 0px 30px;
-}
-
-.navbar-brand {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    font-size: 40px;
-}
-
-.navbar-collapse {
-    justify-content: right;
-}
-
-.navbar-nav li {
-    font-size: 17px;
-}
-
 /*Contact*/
 
 .contact_container {
@@ -502,14 +480,6 @@ footer .containers .contact .info li a {
 }
 
 @media (max-width: 768px) {
-
-    .container-fluid {
-        padding: 0px 10px;
-    }
-
-    .navbar-brand {
-        font-size: 20px;
-    }
 
     .contact_container {
         flex-direction: column;

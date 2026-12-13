@@ -1,0 +1,42 @@
+/* ===========================
+   SHARED NAVBAR STYLES
+   Applied on every page
+   =========================== */
+
+.container-fluid {
+    padding: 0px 30px;
+}
+
+.navbar-brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 40px;
+}
+
+.navbar-collapse {
+    justify-content: right;
+}
+
+.navbar-nav li {
+    font-size: 17px;
+}
+
+/* Active link highlight */
+.navbar-nav .nav-link.active {
+    font-weight: 700;
+    color: #1e4997 !important;
+    border-bottom: 2px solid #1e4997;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container-fluid {
+        padding: 0px 10px;
+    }
+
+    .navbar-brand {
+        font-size: 20px;
+    }
+}

@@ -13,6 +13,7 @@
         integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="src/nav.css">
 
     <!--GOOGLE FONTS-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,7 +52,7 @@
                     <ul class="navbar-nav">
 
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                            <a class="nav-link" href="index.html">Home</a>
                         </li>
 
                         <li class="nav-item">
@@ -133,19 +134,28 @@
 
     <div class="count_container" id="count_Container">
 
-        <div class="count_box" id="count_Box">
+        <div class="count_box count_box_trigger" id="count_Box">
+            <i class="fa-solid fa-clock"></i>
             <h2 id="year">25+</h2>
-            <p>Year of Experience</p>
+            <p>Years of Experience</p>
         </div>
 
-        <div class="count_box" id="count_Box">
+        <div class="count_box">
+            <i class="fa-solid fa-industry"></i>
             <h2 id="manufactured">3000+</h2>
             <p>Heaters Manufactured</p>
         </div>
 
-        <div class="count_box" id="count_Box">
+        <div class="count_box">
+            <i class="fa-solid fa-users"></i>
             <h2 id="clients">45+</h2>
-            <p>Clients</p>
+            <p>Clients Served</p>
+        </div>
+
+        <div class="count_box">
+            <i class="fa-solid fa-award"></i>
+            <h2>ISO</h2>
+            <p>Certified Quality</p>
         </div>
 
     </div>
@@ -165,28 +175,28 @@
                     and 10.70mm.</p>
             </div>
 
-            <div class="content_box" onclick="document.location = 'barbeque-chicken.html'">
+            <div class="content_box" onclick="document.location = 'products/products.html'">
                 <img src="src/products/p2.png" alt="Nozzle Band Heater image">
                 <h4>Nozzle Band Heater</h4>
                 <p>Nozzle heaters is an unique heating systems which is high performance mineral insulated band heater,
                     they are best for any type of plastics processing equipment.</p>
             </div>
 
-            <div class="content_box" onclick="document.location = 'veg-burst-pizza.html'">
-                <img src="src/products/p3.png" alt="Strip Heate image">
+            <div class="content_box" onclick="document.location = 'products/products.html'">
+                <img src="src/products/p3.png" alt="Strip Heater image">
                 <h4>Strip Heater</h4>
                 <p>Strip heater is a device which is mounted on a surface and used to heat the surface or air
-                    (gasses).strip heaters are a versatile solution for a number of applications.</p>
+                    (gasses). Strip heaters are a versatile solution for a number of applications.</p>
             </div>
 
-            <div class="content_box" onclick="document.location = 'chocolate-oats-cake.html'">
-                <img src="src/products/p4.png" alt="Catridge Heaters image">
-                <h4>Catridge Heaters</h4>
-                <p>Catridge heaters can be inserted into holes, used as immersion heaters placed directly in liquid or
-                    in protective wells,or can be mounted in pipes or vessels.</p>
+            <div class="content_box" onclick="document.location = 'products/products.html'">
+                <img src="src/products/p4.png" alt="Cartridge Heaters image">
+                <h4>Cartridge Heaters</h4>
+                <p>Cartridge heaters can be inserted into holes, used as immersion heaters placed directly in liquid or
+                    in protective wells, or can be mounted in pipes or vessels.</p>
             </div>
 
-            <div class="content_box" onclick="document.location = 'spaghetti.html'">
+            <div class="content_box" onclick="document.location = 'products/products.html'">
                 <img src="src/products/p5.png" alt="Coil Heaters image">
                 <h4>Coil Heaters</h4>
                 <p>Coil heaters are an advance concept of thermal engineering which has a construction similar to high
@@ -194,13 +204,17 @@
                     cable heaters.</p>
             </div>
 
-            <div class="content_box" onclick="document.location = 'mexican-salad.html'">
+            <div class="content_box" onclick="document.location = 'products/products.html'">
                 <img src="src/products/p6.png" alt="Needle Thermocouple image">
                 <h4>Needle Thermocouple</h4>
-                <p>Type K thermocouple food penetration needle probe for monitoring food during cooking Measures
-                    temperature from -40 to +500 degrees F (-40 to +260 degrees C)</p>
+                <p>Type K thermocouple food penetration needle probe for monitoring food during cooking. Measures
+                    temperature from -40 to +500 degrees F (-40 to +260 degrees C).</p>
             </div>
 
+        </div>
+
+        <div class="view_all_wrap">
+            <a href="products/products.html" class="view_all_btn">View All Products &nbsp;<i class="fa-solid fa-arrow-right"></i></a>
         </div>
 
     </div>
@@ -223,7 +237,7 @@
                         <img src="src/clients/Anusham.jpg">
                     </div>
                     <div class="slide">
-                        <img src="src/clients/Shree Abhirami.jpg    ">
+                        <img src="src/clients/Shree Abhirami.jpg">
                     </div>
                     <div class="slide">
                         <img src="src/products/demo.jpg">
@@ -320,6 +334,7 @@
 
 
     <script src="index.js"></script>
+    <script src="src/nav.js"></script>
 
     <!--BOOTSTRAP JS-->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
