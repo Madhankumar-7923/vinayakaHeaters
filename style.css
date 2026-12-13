@@ -43,45 +43,143 @@ body {
 /*Carousel*/
 
 .carousel_container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    background-color: #ffffff;
+    width: 100%;
+    overflow: hidden;
 }
 
 #carouselExampleAutoplaying {
-    height: 400px;
     width: 100%;
-
-    background-color: rgb(255, 255, 255);
+    height: 500px;
 }
 
 .carousel-inner {
     height: 100%;
 }
 
-.active {
-    left: 20%;
-    width: 60%;
-}
-
 .carousel-item {
-    left: 20%;
-
     height: 100%;
-    width: 60%;
+    width: 100%;
+    left: 0;
 }
 
 .d-block {
-    object-fit: fill;
-    height: 100%;
     width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(0.62);
 }
 
-.c_btn {
-    color: black;
-    background-color: rgb(0, 0, 0);
+/* Overlay caption */
+
+.carousel-caption-custom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    top: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 0 8%;
+    color: #fff;
+}
+
+.carousel-caption-custom h2 {
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 14px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+
+    transform: translateY(20px);
+    opacity: 0;
+    transition: transform 0.7s ease 0.15s, opacity 0.7s ease 0.15s;
+}
+
+.carousel-caption-custom p {
+    font-size: 20px;
+    margin-bottom: 24px;
+    opacity: 0;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.3);
+
+    transform: translateY(20px);
+    transition: transform 0.7s ease 0.3s, opacity 0.7s ease 0.3s;
+}
+
+.carousel-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 12px 30px;
+
+    background-color: #1e4997;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: "EB Garamond", serif;
+
+    opacity: 0;
+    transform: translateY(20px);
+    transition: transform 0.7s ease 0.45s, opacity 0.7s ease 0.45s,
+                background-color 0.3s ease;
+}
+
+.carousel-cta:hover {
+    background-color: #163a7a;
+    color: #fff;
+}
+
+/* Animate caption in when slide is active */
+.carousel-item.active .carousel-caption-custom h2,
+.carousel-item.active .carousel-caption-custom p,
+.carousel-item.active .carousel-caption-custom .carousel-cta {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Indicators */
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    background-color: rgba(255,255,255,0.5);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.carousel-indicators .active {
+    background-color: #fff;
+    transform: scale(1.3);
+}
+
+/* Controls — always visible at low opacity, full on hover/focus */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+    opacity: 0.45;
+    transition: opacity 0.3s ease;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-prev:focus,
+.carousel-control-next:hover,
+.carousel-control-next:focus {
+    opacity: 1;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0,0,0,0.45);
+    border-radius: 50%;
+    padding: 20px;
+    background-size: 50%;
 }
 
 
@@ -321,11 +419,12 @@ body {
 
     padding: 15px;
 
-    height: 100px;
+    height: 150px;
     width: 200px;
 }
 
 .slide img {
+    height: 100%;
     width: 100%;
 
     border-radius: 15px;
@@ -518,23 +617,21 @@ footer .containers .contact .info li a {
     /*CAROUSEL*/
 
     #carouselExampleAutoplaying {
-        height: 200px;
-        width: 100%;
+        height: 300px;
     }
 
-    .active {
-        left: 0%;
-        width: 100%;
+    .carousel-caption-custom h2 {
+        font-size: 28px;
     }
 
-    .carousel-item {
-        left: 0%;
-
-        width: 100%;
+    .carousel-caption-custom p {
+        font-size: 15px;
+        margin-bottom: 16px;
     }
 
-    .d-block {
-        object-fit: fill;
+    .carousel-cta {
+        padding: 10px 22px;
+        font-size: 14px;
     }
 
     .content_box img {
@@ -558,6 +655,18 @@ footer .containers .contact .info li a {
         margin-top: 1rem;
         padding: 10px;
         gap: 1px;
+    }
+
+    .carousel-caption-custom {
+        padding: 0 5%;
+    }
+
+    .carousel-caption-custom h2 {
+        font-size: 22px;
+    }
+
+    .carousel-caption-custom p {
+        display: none;
     }
 
     .intro_text {
